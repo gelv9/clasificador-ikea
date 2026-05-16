@@ -1,0 +1,91 @@
+item_id,name,category,short_description,price
+1,BILLY,Bookcases & shelving units,Bookcase with adjustable shelves white 80x28x202 cm,59.99
+2,KALLAX,Bookcases & shelving units,Shelf unit white 77x77 cm,69.99
+3,HEMNES,Bookcases & shelving units,Bookcase white stain 90x197 cm,159.00
+4,IVAR,Bookcases & shelving units,Shelf unit pine 89x30x179 cm,79.99
+5,LACK,Tables & desks,Side table black-brown 55x55 cm,12.99
+6,LINNMON,Tables & desks,Table top white 150x75 cm,25.99
+7,BEKANT,Tables & desks,Desk white 160x80 cm,249.00
+8,MICKE,Tables & desks,Desk white 73x50 cm,79.99
+9,ALEX,Tables & desks,Drawer unit on castors white 36x76 cm,99.99
+10,KULLEN,Chests of drawers,Chest of 3 drawers black-brown 70x72 cm,59.99
+11,MALM,Chests of drawers,Chest of 6 drawers white 160x78 cm,229.00
+12,HEMNES,Chests of drawers,Chest of 8 drawers white stain 160x96 cm,259.00
+13,NORDLI,Chests of drawers,Chest of 6 drawers white 160x84 cm,299.00
+14,HEMNES,Beds,Bed frame white stain 160x200 cm,349.00
+15,MALM,Beds,Bed frame high white 140x200 cm,259.00
+16,BRIMNES,Beds,Bed frame with storage white 140x200 cm,299.00
+17,NEIDEN,Beds,Bed frame pine natural 90x200 cm,79.99
+18,MORGEDAL,Beds,Foam mattress medium firm dark grey 140x200 cm,179.00
+19,HAUGA,Wardrobes,Wardrobe with 2 doors white 89x55x199 cm,169.00
+20,PAX,Wardrobes,Wardrobe frame white 75x58x236 cm,120.00
+21,BRIMNES,Wardrobes,Wardrobe with 3 doors white 117x190 cm,199.00
+22,KLEPPSTAD,Wardrobes,Wardrobe with 2 doors white 79x176 cm,99.99
+23,EKTORP,Sofas & armchairs,3-seat sofa Totebo light beige,549.00
+24,KIVIK,Sofas & armchairs,4-seat sofa with chaise longue Hillared dark blue,849.00
+25,FRIHETEN,Sofas & armchairs,Corner sofa-bed with storage Skiftebo dark grey,549.00
+26,POÄNG,Sofas & armchairs,Armchair birch veneer Hillared dark blue,179.00
+27,LANDSKRONA,Sofas & armchairs,3-seat sofa with chaise longue metal black,895.00
+28,STEFAN,Chairs,Chair pine white 41x43x90 cm,29.99
+29,INGOLF,Chairs,Chair antique stain 43x45x91 cm,49.99
+30,TOBIAS,Chairs,Chair transparent chrome plated,79.99
+31,HENRIKSDAL,Chairs,Chair with removable cover birch Blekinge white,119.00
+32,ODGER,Chairs,Chair anthracite 51x56x95 cm,89.99
+33,NORDEN,Tables & desks,Dining table birch 89x152x75 cm,299.00
+34,EKEDALEN,Tables & desks,Extendable table dark brown 80x120x75 cm,199.00
+35,STRANDTORP,Tables & desks,Extendable table brown 150x205x75 cm,399.00
+36,HEMNES,TV & media furniture,TV bench black-brown 148x47x57 cm,129.00
+37,BESTA,TV & media furniture,TV bench white 120x42x39 cm,99.99
+38,KALLAX,TV & media furniture,TV bench with doors white 147x60 cm,149.00
+39,UPPLEVA,TV & media furniture,TV bench with integrated storage white 180x45x53 cm,299.00
+40,STUVA,Children's furniture,Storage combination with door white 120x50x192 cm,220.00
+41,FLISAT,Children's furniture,Children's desk 57x45 cm,79.99
+42,SUNDVIK,Children's furniture,Cot white 60x120 cm,99.99
+43,KURA,Children's furniture,Reversible bed white pine 90x200 cm,199.00
+44,TROFAST,Children's furniture,Storage combination with boxes white pink 46x30x94 cm,110.00
+45,BEKVÄM,Trolleys,Step stool birch 30x33x50 cm,19.99
+46,RÅSKOG,Trolleys,Trolley white 35x45x78 cm,29.99
+47,NISSAFORS,Trolleys,Trolley galvanised 52x28x86 cm,34.99
+48,FÖRHÖJA,Trolleys,Kitchen trolley white 51x61 cm,69.99
+49,KALLAX,Bookcases & shelving units,Shelf unit with 4 inserts white 77x147 cm,109.00
+50,ELVARLI,Bookcases & shelving units,Shelving unit bamboo 79x36x216 cm,49.99
+51,FINNBY,Bookcases & shelving units,Shelf unit black 60x24x187 cm,89.99
+52,OXBERG,Bookcases & shelving units,Door white 40x192 cm,30.00
+53,LIXHULT,Bookcases & shelving units,Cabinet metal white 35x60 cm,39.99
+54,DRAGSVIK,Room dividers,3-panel room divider white 250x3x200 cm,149.00
+55,RÖNNSKÄR,Room dividers,Room divider bamboo 120x180 cm,79.99
+56,VILTO,Room dividers,Room divider light bamboo 200x180 cm,99.99
+57,BJÖRKSNÄS,Beds,Bed frame solid birch 140x200 cm,549.00
+58,GJÖRA,Beds,Bed frame solid pine 90x200 cm,159.00
+59,TARVA,Beds,Day bed frame with 2 drawers pine 80x200 cm,199.00
+60,MANDAL,Beds,Bed frame with storage birch 140x202 cm,419.00
+61,HEMNES,Chests of drawers,Chest of 3 drawers grey 108x50x96 cm,179.00
+62,BREIVIK,Chests of drawers,Chest of 6 drawers white 90x117 cm,249.00
+63,TYSSEDAL,Chests of drawers,Chest of 6 drawers white 176x99 cm,329.00
+64,VESTBY,Tables & desks,Coffee table dark brown 118x59x40 cm,89.99
+65,LUNNARP,Tables & desks,Coffee table antique stain 90x55x37 cm,99.99
+66,TOFTERYD,Tables & desks,Coffee table high gloss white 92x92x37 cm,129.00
+67,GRÖNLID,Sofas & armchairs,2-seat sofa Sporda dark grey,499.00
+68,VIMLE,Sofas & armchairs,3-seat sofa with chaise longue Saxemara light blue,895.00
+69,Stockholm,Sofas & armchairs,3-seat sofa Sandbacka dark grey,995.00
+70,UPPLAND,Sofas & armchairs,Sofa with chaise longue Totebo light beige,749.00
+71,LOCKSTA,Wardrobes,Wardrobe white 120x50x200 cm,199.00
+72,SONGESAND,Wardrobes,Wardrobe with 2 doors white 82x200 cm,129.00
+73,AURDAL,Wardrobes,Open wardrobe combination white 190x57x190 cm,169.00
+74,MELLTORP,Tables & desks,Table white 75x75 cm,29.99
+75,RÖNNINGE,Chairs,Chair birch 44x46x81 cm,79.99
+76,LEIFARNE,Chairs,Chair yellow 52x57x79 cm,59.99
+77,BALTSAR,Chairs,Chair birch Gunnared beige,89.99
+78,EKEDALEN,Chairs,Chair dark brown Orrsta light grey,129.00
+79,NORDEN,Chairs,Chair white 43x47x91 cm,69.99
+80,NORRNÄS,TV & media furniture,TV bench dark grey 150x40x42 cm,149.00
+81,HAVSTA,TV & media furniture,TV bench with base white 160x35x54 cm,179.00
+82,FJÄLLBO,TV & media furniture,TV bench black 100x36x54 cm,89.99
+83,SMYGA,Children's furniture,Toy storage with wheels multicolour 73x39x58 cm,49.99
+84,LÄTT,Children's furniture,Children's table and 2 chairs white pine,59.99
+85,BUSUNGE,Children's furniture,Extendable bed light pink 80x200 cm,129.00
+86,NATTSMYG,Children's furniture,Children's stool dark grey 28x27x30 cm,12.99
+87,ALGOT,Bookcases & shelving units,Wall upright metal white 84 cm,10.00
+88,BOAXEL,Bookcases & shelving units,Wall upright white 60 cm,7.99
+89,JONAXEL,Bookcases & shelving units,Open wardrobe combination white 89x51x173 cm,149.00
+90,ENHET,Bookcases & shelving units,Wall storage combination white 120x32x204 cm,249.00
